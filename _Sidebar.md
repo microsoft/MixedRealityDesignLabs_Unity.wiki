@@ -7,7 +7,7 @@
 - [Interactable Object](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Interactable-Object)
 - [App Bar and Bounding Box](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/App-Bar-and-Bounding-Box)
 - [Object Collection](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Object-Collection)
-- Dialog
+- [Dialog](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Dialog)
 - [Progress](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Progress)
 
 ### Sample Apps
