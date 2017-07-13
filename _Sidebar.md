@@ -13,3 +13,10 @@
 ### Sample Apps
 - [Periodic Table of the Elements](https://github.com/Microsoft/MRDesignLabs_Unity_PeriodicTable)
 - [Lunar Module](https://github.com/Microsoft/MRDesignLabs_Unity_LunarModule)
+
+### Contributing
+- Contributor License Agreement
+
+### Links
+- Windows Mixed Reality Dev Center
+- Mixed Reality Design Guidance
