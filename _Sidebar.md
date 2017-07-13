@@ -8,6 +8,7 @@
 - App Bar and Bounding Box
 - Object Collection
 - Dialog
+- Progress
 
 ### Sample Apps
 - Periodic Table of the Elements
