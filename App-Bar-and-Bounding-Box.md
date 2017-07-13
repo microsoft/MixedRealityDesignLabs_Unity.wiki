@@ -1,7 +1,8 @@
 <img src="https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/HolobarAndBoundingBox_Hero.jpg">
 
-### Test Scene: ManipulationGizmo_Examples.unity 
-https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes/
+### Test Scene ###
+You can find the samples in the scene **ManipulationGizmo_Examples.unity** under 
+https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes
 
 ---
 There are three components to ensure the Holobar and bounding box work inside of your Unity project.
