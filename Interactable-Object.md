@@ -1,8 +1,11 @@
+<img src="https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/InteractibleObject_Hero.jpg">
+
 ### Interactable Object Test Scene ###
 You can find the samples in the scene **InteractableObject_Examples.unity** under 
 https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes
 
 ![InteractableObject_Examples.unity scene showing various examples of Interactable Object.](https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/InteractibleObject_TestScene.jpg)
+---
 
 
 ### Mesh button ###
