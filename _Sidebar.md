@@ -18,5 +18,6 @@
 - Contributor License Agreement
 
 ### Links
-- Windows Mixed Reality Dev Center
-- Mixed Reality Design Guidance
+- [Mixed Reality Design Guidance](https://developer.microsoft.com/en-us/windows/mixed-reality/design)
+- [Windows Mixed Reality Dev Center](https://developer.microsoft.com/en-us/windows/mixed-reality)
+- [Mixed Reality Academy](https://developer.microsoft.com/en-us/windows/mixed-reality/academy)
