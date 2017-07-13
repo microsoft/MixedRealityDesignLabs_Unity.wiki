@@ -1,6 +1,6 @@
 <img src="https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/HolobarAndBoundingBox_Hero.jpg">
 
-### Test Scene ###
+### Unity Test Scene ###
 You can find the samples in the scene **ManipulationGizmo_Examples.unity** under 
 https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes
 
