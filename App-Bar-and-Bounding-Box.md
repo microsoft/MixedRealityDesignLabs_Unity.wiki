@@ -5,7 +5,7 @@ You can find the samples in the scene **ManipulationGizmo_Examples.unity** under
 https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes
 
 ---
-There are three components to ensure the Holobar and bounding box work inside of your Unity project.
+There are three components to ensure the App Bar and Bounding Box work inside of your Unity project.
 
 The first is the **BoundingBoxTarget.cs** component. If an InteractableObject with a [BoundingBoxTarget.cs](https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/DesignLabs_Unity_Examples/Assets/MRDesignLab/HUX/Scripts/Interaction/BoundingBoxTarget.cs) component is interacted with, it will request the App bar and take it from the last interacted object. It essentially is the glue to make all of the MRDesignLab manipulation components talk to each other. Assign BoundingBoxTarget.cs script to any objects that you want to use bounding box and app bar.
 
