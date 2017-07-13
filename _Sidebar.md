@@ -1,5 +1,5 @@
 ### Project
-- Home
+- [Home](https://github.com/Microsoft/MRDesignLabs_Unity/wiki)
 - Folder Structure
 - HUX
 
