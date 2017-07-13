@@ -11,5 +11,5 @@
 - [Progress](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Progress)
 
 ### Sample Apps
-- Periodic Table of the Elements
-- Lunar Module
+- [Periodic Table of the Elements](https://github.com/Microsoft/MRDesignLabs_Unity_PeriodicTable)
+- [Lunar Module](https://github.com/Microsoft/MRDesignLabs_Unity_LunarModule)
