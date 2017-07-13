@@ -8,7 +8,7 @@
 - [App Bar and Bounding Box](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/App-Bar-and-Bounding-Box)
 - [Object Collection](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Object-Collection)
 - Dialog
-- Progress
+- [Progress](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Progress)
 
 ### Sample Apps
 - Periodic Table of the Elements
