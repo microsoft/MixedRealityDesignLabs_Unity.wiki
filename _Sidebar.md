@@ -4,7 +4,7 @@
 - HUX
 
 ### Common Controls
-- [Interactable Object(Button)](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Interactable-Object)
+- [Interactable Object](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Interactable-Object)
 - [App Bar and Bounding Box](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/App-Bar-and-Bounding-Box)
 - Object Collection
 - Dialog
