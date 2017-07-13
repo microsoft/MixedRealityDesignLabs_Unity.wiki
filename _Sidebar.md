@@ -15,7 +15,7 @@
 - [Lunar Module](https://github.com/Microsoft/MRDesignLabs_Unity_LunarModule)
 
 ### Contributing
-- Contributor License Agreement
+- [Contributor License Agreement](https://github.com/Microsoft/MRDesignLabs_Unity/wiki/Contributor-License-Agreement)
 
 ### Links
 - [Mixed Reality Design Guidance](https://developer.microsoft.com/en-us/windows/mixed-reality/design)
