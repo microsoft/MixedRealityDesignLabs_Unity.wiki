@@ -4,5 +4,5 @@ Dialog is a transient UI element which appears when something happens that requi
 
 
 ### Unity Test Scene ###
-You can find the samples in the scene **Dialog_Examples.unity** under 
+You can find the samples in the scene **SimpleDialog_Examples.unity** under 
 https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity_Examples/Assets/MRDL_ControlsExample/Scenes
