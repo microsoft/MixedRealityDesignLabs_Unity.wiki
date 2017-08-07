@@ -32,7 +32,7 @@ Please make sure **ManipulationTranslate** is checked in **InteractionManager** 
 
 <img src="https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/BoundingBoxAppBar-scene.jpg" alt="The bounding box and app bar prefabs in the scene" width="550px">
 
-You can find the **AppBar.prefab** in [/MRDesignLab/HUX/Prefabs/Dialogs](https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity/Assets/MRDesignLab/HUX/Prefabs/Dialogs/) and the **BoundingBox.prefab** can be found in [/MRDesignLab/HUX/Examples/Prefabs/](https://github.com/Microsoft/MRDesignLabs_Unity/tree/master/DesignLabs_Unity/MRDesignLab/HUX/Prefabs/Dialogs/Assets/MRDesignLab/HUX/Examples/Prefabs/). Changes made to these prefabs will affect all scenes that use them.
+You can find the **AppBar.prefab** in [/MRDesignLab/HUX/Prefabs/Dialogs](https://github.com/Microsoft/MRDesignLabs_Unity_Tools/tree/8fc1d31c5fd122872db9ef58df1e3c6561f23655/HUX/Prefabs/Dialogs) and the **BoundingBox.prefab** can be found in [/MRDesignLab/HUX/Examples/Prefabs/Dialogs](https://github.com/Microsoft/MRDesignLabs_Unity_Tools/tree/8fc1d31c5fd122872db9ef58df1e3c6561f23655/HUX/Prefabs/Dialogs). Changes made to these prefabs will affect all scenes that use them.
 
 
 <img src="https://github.com/Microsoft/MRDesignLabs_Unity/blob/master/External/ReadMeImages/BoundingBoxAppBar-TargetInspector.jpg" alt="Bounding Box Target script provides everything needed to enable object manipulation" width="550px">
